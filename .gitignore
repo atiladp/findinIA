@@ -86,3 +86,6 @@ next-env.d.ts
 # ——— Misc ———
 tmp/
 temp/
+
+CLAUDE.md
+AGENTS.md
